@@ -1,28 +1,23 @@
-<div align="center">
 
-<img src="banner.svg" alt="joyce.data — Data Engineering & Applied AI" width="100%"/>
+# joyce.data — Data, Analytics & Financial Compliance
 
+Data and business analysis profile focused on **AML/PLD-FT**, regulatory rules (**COAF, KYC, PEP**), and data integrity in financial workflows.
 
-</div>
+## Core Focus
+- **SQL & Data Modeling:** relational queries, stored-procedure logic, views, and reconciliation checks.
+- **ETL & Pipelines:** structured ingestion, validation routines, and integration patterns across SQL Server and `.NET` ecosystems.
+- **Applied Exploration:** hands-on study repositories in Python, analytics workflows, and client-side Databricks concepts.
 
----
+## Selected Study & Reference Notes
+- **Ingestion Patterns:** notes and scripts comparing file, view, API, and batch loading trade-offs.
+- **Alert Logic & Triage:** conceptual SQL/Python examples for rule thresholds, risk segmentation, and queue prioritization.
+- **Database Craft:** DDL/DML snippets, indexing/tuning notes, and auditability checklists.
 
-### ✦ About
+> Repositories here document technical study, SQL/ETL patterns, and domain modeling — not production client code or proprietary compliance rules.
 
-Data Engineer with a background in QA and Business Analysis. I treat data quality and integrity as part of the design, not a final checklist.
-
-Current focus: data pipelines and SQL rules for fraud detection, feeding analyst work queues. Reports and dashboards for business visibility.
-
-Stack: SQL, Python, AWS, Databricks, ELT/SSIS, .NET (C#) APIs, Azure DevOps. Currently applying AI to reduce false positives in transaction monitoring (AML).
-
-Background: technical support (2005) → QA and Business Analysis on critical financial systems → Data Engineering (2020–present). This path shapes how I work: technical execution paired with direct problem discovery — with clients or teammates.
-
-Open to industries beyond finance.
-
-I document my learning publicly — every repository here is a step, not just a final result.
-
-
-**→ See the full portfolio, with solution case studies: [joycequoos.github.io](https://joycequoos.github.io/)**
+## Links
+- LinkedIn: https://www.linkedin.com/in/joycequoos
+- Portfolio: https://joycequoos.github.io/
 
 ---
 
